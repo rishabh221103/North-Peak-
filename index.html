@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NorthPeak Digital | Next-Gen Web Development Agency</title>
+  <meta name="description" content="NorthPeak Digital is an elite web development agency crafting high-performance, responsive web applications with semantic code and modern visual finishes.">
+
+  <!-- Performance & Resource Hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <!-- Google Fonts with display=swap -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Screen Reader Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- 1. Sticky Glassmorphic Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="#hero" class="brand-logo" id="brandLogo" aria-label="NorthPeak Digital Home">
+        <div class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          </svg>
+        </div>
+        NorthPeak<span class="text-gradient">.</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks" role="menubar">
+          <li role="none"><a href="#hero" class="nav-link active" role="menuitem">Home</a></li>
+          <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+          <li role="none"><a href="#results" class="nav-link" role="menuitem">Results</a></li>
+          <li role="none"><a href="#pricing" class="nav-link" role="menuitem">Pricing</a></li>
+          <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <a href="#contact" class="btn btn-primary" style="padding: 0.625rem 1.25rem; font-size: 0.9rem;">Get Started</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-dot"></span> Web Development & Growth Engineering
+          </div>
+          <h1 id="hero-heading">Crafting High-Performance <span class="text-gradient">Digital Experiences</span></h1>
+          <p>We build bespoke, blazing-fast web applications designed for scale. Zero bloat, pure hand-crafted engineering discipline.</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Build Your Project
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+
+          <div class="trust-badges">
+            <div class="avatars-group">
+              <img class="avatar-img" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Sarah J., CTO" width="40" height="40" loading="lazy" decoding="async">
+              <img class="avatar-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Marcus V., CEO" width="40" height="40" loading="lazy" decoding="async">
+              <img class="avatar-img" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Elena R., VP Marketing" width="40" height="40" loading="lazy" decoding="async">
+            </div>
+            <div class="trust-text">
+              <strong>Rated 4.9/5 by 60+ Tech Leaders</strong>
+              Trusted by high-growth startups & enterprises
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-preview">
+            <div class="code-mockup">
+              <div class="code-header">
+                <span class="code-dot dot-red"></span>
+                <span class="code-dot dot-yellow"></span>
+                <span class="code-dot dot-green"></span>
+              </div>
+              <code>
+                <span style="color: #F43F5E;">const</span> NorthPeak = {<br>
+                &nbsp;&nbsp;architecture: <span style="color: #10B981;">'Semantic HTML5 & Modern CSS'</span>,<br>
+                &nbsp;&nbsp;performanceScore: <span style="color: #00F0FF;">100</span>,<br>
+                &nbsp;&nbsp;responsiveBreakpoints: [<span style="color: #FBBF24;">'360px'</span>, <span style="color: #FBBF24;">'768px'</span>, <span style="color: #FBBF24;">'1440px'</span>],<br>
+                &nbsp;&nbsp;pageBuilders: <span style="color: #F43F5E;">false</span>,<br>
+                &nbsp;&nbsp;handCraftedCode: <span style="color: #10B981;">true</span><br>
+                };<br><br>
+                <span style="color: #94A3B8;">// Outputting client revenue acceleration</span><br>
+                NorthPeak.scaleApp();
+              </code>
+            </div>
+
+            <div class="floating-badge">
+              <div class="badge-icon-box" aria-hidden="true">✓</div>
+              <div>
+                <strong style="display: block; font-size: 0.95rem; color: #FFFFFF;">99.8% Lighthouse Score</strong>
+                <span style="font-size: 0.8rem; color: #CBD5E1;">Optimal speed & SEO benchmark</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Grid Section -->
+    <section class="section-padding" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge">Capabilities</div>
+          <h2 id="services-heading">Our Core Engineering Services</h2>
+          <p>Hand-crafted solutions tailored to accelerate your business growth without framework overhead.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Custom Web Apps</h3>
+            <p>High-end single page applications and progressive web platforms built with clean, modular HTML, CSS, and JS.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about Custom Web Apps">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>UI/UX Architecture</h3>
+            <p>User-centered interface design systems with micro-interactions, responsive flex layouts, and glassmorphism styling.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about UI/UX Architecture">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Performance Optimization</h3>
+            <p>Sub-second page load times, image compression, minimal bundle size, and Core Web Vitals perfection.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about Performance Optimization">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>SEO & Technical Audit</h3>
+            <p>Semantic HTML5 structure, structured data schema, open graph tags, and accessibility compliance.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about SEO and Technical Audit">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+            </div>
+            <h3>API Integration</h3>
+            <p>Seamless connection with payment gateways, headless CRMs, authentication systems, and cloud functions.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about API Integration">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            </div>
+            <h3>Conversion Rate Optimization</h3>
+            <p>A/B testing-ready landing pages designed psychologically to maximize visitor inquiry conversion.</p>
+            <a href="#contact" class="service-link" aria-label="Learn more about Conversion Rate Optimization">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Results & Testimonials Section -->
+    <section class="section-padding results-section" id="results" aria-labelledby="results-heading">
+      <div class="container">
+        <!-- Metric Counters -->
+        <div class="metrics-bar" role="region" aria-label="Key Performance Indicators">
+          <div class="metric-item">
+            <div class="number metric-number" data-target="240" data-prefix="+" data-suffix="%">+240%</div>
+            <div class="label">Average Client ROI Boost</div>
+          </div>
+          <div class="metric-item">
+            <div class="number metric-number" data-target="99.9" data-prefix="" data-suffix="%">99.9%</div>
+            <div class="label">Guaranteed Uptime</div>
+          </div>
+          <div class="metric-item">
+            <div class="number metric-number" data-target="45" data-prefix="" data-suffix="+">45+</div>
+            <div class="label">Enterprise Launches</div>
+          </div>
+          <div class="metric-item">
+            <div class="number metric-number" data-target="100" data-prefix="" data-suffix="ms"><100ms</div>
+            <div class="label">Average First Input Delay</div>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <div class="badge">Social Proof</div>
+          <h2 id="results-heading">Client Success Stories</h2>
+          <p>See how NorthPeak Digital transforms web presence for industry pioneers.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="quote">"NorthPeak delivered our web application weeks ahead of schedule. Their attention to layout precision across mobile and 4K displays is unmatched."</p>
+            </div>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Sarah Jenkins" class="client-avatar" width="48" height="48" loading="lazy" decoding="async">
+              <div class="client-details">
+                <h4>Sarah Jenkins</h4>
+                <span>VP of Product, FinTech Pulse</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="quote">"Eliminating third-party page builders in favor of NorthPeak's hand-built architecture reduced our site load time from 4.2s to 0.4s!"</p>
+            </div>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Marcus Vance" class="client-avatar" width="48" height="48" loading="lazy" decoding="async">
+              <div class="client-details">
+                <h4>Marcus Vance</h4>
+                <span>Founder, Nexus SaaS</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="quote">"The responsive breakdown at 360px, 768px, and desktop is flawless. Our mobile conversion rate jumped by 180% within the first month."</p>
+            </div>
+            <div class="client-info">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=80" alt="Elena Rostova" class="client-avatar" width="48" height="48" loading="lazy" decoding="async">
+              <div class="client-details">
+                <h4>Elena Rostova</h4>
+                <span>Head of Marketing, CloudApex</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Pricing Tiers Section -->
+    <section class="section-padding" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge">Pricing Plans</div>
+          <h2 id="pricing-heading">Transparent Investment Tiers</h2>
+          <p>No hidden fees. Pick the package that aligns with your growth ambitions.</p>
+        </div>
+
+        <!-- Billing Toggle -->
+        <div class="pricing-toggle-wrapper">
+          <span class="toggle-label active" id="labelMonthly">Monthly Billing</span>
+          <label class="switch" for="billingToggle">
+            <input type="checkbox" id="billingToggle" aria-label="Toggle between monthly and annual billing">
+            <span class="slider"></span>
+          </label>
+          <span class="toggle-label" id="labelAnnual">Annual Billing</span>
+          <span class="discount-tag">Save 20%</span>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Starter -->
+          <article class="pricing-card">
+            <div class="pricing-header">
+              <h3>Launchpad</h3>
+              <p>Ideal for emerging startups needing a rapid, high-impact landing web app.</p>
+            </div>
+            <div class="price-box">
+              <span class="price-amount">$2,499</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="features-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Single-Page Hand-Built Site</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Responsive (360px - 1440px+)</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Contact Form with Validation</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 95+ Lighthouse Performance</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary" style="width: 100%;">Select Launchpad</a>
+          </article>
+
+          <!-- Tier 2: Featured Scaler -->
+          <article class="pricing-card featured">
+            <div class="popular-badge">Most Popular</div>
+            <div class="pricing-header">
+              <h3>Growth Scaler</h3>
+              <p>Comprehensive agency engineering for scaling businesses & digital brands.</p>
+            </div>
+            <div class="price-box">
+              <span class="price-amount">$4,999</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="features-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Everything in Launchpad</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Custom Micro-Animations & Graphics</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Dynamic Testimonials & Metrics</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Priority 24/7 SLA Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary" style="width: 100%;">Get Started Now</a>
+          </article>
+
+          <!-- Tier 3: Enterprise -->
+          <article class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise Apex</h3>
+              <p>Bespoke web application development for complex multi-product organizations.</p>
+            </div>
+            <div class="price-box">
+              <span class="price-amount">$9,999</span>
+              <span class="price-period">/month</span>
+            </div>
+            <ul class="features-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Everything in Growth Scaler</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Custom API Architecture & Backend</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Advanced Security Audit & Hardening</li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Dedicated Senior Lead Engineer</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary" style="width: 100%;">Contact Enterprise</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Form Section -->
+    <section class="section-padding" id="contact" style="background: var(--bg-secondary);" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-container">
+          <div class="contact-info">
+            <div class="badge">Contact Us</div>
+            <h2 id="contact-heading">Let's Engineer Something Extraordinary</h2>
+            <p>Ready to replace slow page builders with hand-crafted web excellence? Tell us about your project requirements.</p>
+
+            <div class="contact-meta">
+              <div class="meta-item">
+                <div class="meta-icon" aria-hidden="true">✉</div>
+                <div class="meta-text">
+                  <h5>Direct Email</h5>
+                  <p>engineering@northpeakdigital.com</p>
+                </div>
+              </div>
+
+              <div class="meta-item">
+                <div class="meta-icon" aria-hidden="true">📍</div>
+                <div class="meta-text">
+                  <h5>Global Headquarters</h5>
+                  <p>San Francisco, CA & London, UK</p>
+                </div>
+              </div>
+
+              <div class="meta-item">
+                <div class="meta-icon" aria-hidden="true">⚡</div>
+                <div class="meta-text">
+                  <h5>Response Commitment</h5>
+                  <p>Guaranteed response within 24 hours</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <form id="agencyContactForm" novalidate aria-label="Agency Contact Inquiry Form">
+              <div class="form-group">
+                <label for="fullName" class="form-label">Full Name *</label>
+                <input type="text" id="fullName" class="form-control" placeholder="e.g. Alexander Wright" required aria-required="true" aria-describedby="fullNameError">
+                <div class="error-message" id="fullNameError" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input type="email" id="email" class="form-control" placeholder="alexander@company.com" required aria-required="true" aria-describedby="emailError">
+                <div class="error-message" id="emailError" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="serviceSelect" class="form-label">Service Interest *</label>
+                <select id="serviceSelect" class="form-control" required aria-required="true" aria-describedby="serviceError">
+                  <option value="" disabled selected>Select a primary capability...</option>
+                  <option value="custom_web_app">Custom Web Application</option>
+                  <option value="ui_ux_design">UI/UX Architecture</option>
+                  <option value="performance_optimization">Performance & Speed Audit</option>
+                  <option value="seo_growth">SEO & Growth Engineering</option>
+                  <option value="api_integration">API & Cloud Integration</option>
+                </select>
+                <div class="error-message" id="serviceError" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Project Details *</label>
+                <textarea id="message" class="form-control" placeholder="Describe your goal, timeline, and budget expectation..." required aria-required="true" aria-describedby="messageError"></textarea>
+                <div class="error-message" id="messageError" aria-live="polite"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+                Submit Inquiry
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification Modal -->
+  <div class="toast-notification" id="toastNotification" role="alert" aria-live="assertive">
+    <div class="toast-icon" aria-hidden="true">✓</div>
+    <div id="toastMessage" style="font-weight: 500; font-size: 0.9rem;"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo" aria-label="NorthPeak Digital Home Footer">
+            <div class="logo-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+            </div>
+            NorthPeak<span class="text-gradient">.</span>
+          </a>
+          <p>Hand-crafted responsive layout, semantic HTML5 markup, zero page-builder overhead, and ultra-high performance.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#services">Services Grid</a></li>
+            <li><a href="#results">Results & Stats</a></li>
+            <li><a href="#pricing">Pricing Tiers</a></li>
+            <li><a href="#contact">Contact Form</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Web Applications</a></li>
+            <li><a href="#services">UI/UX Systems</a></li>
+            <li><a href="#services">Core Web Vitals</a></li>
+            <li><a href="#services">Conversion Optimization</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance</h4>
+          <p style="color: var(--text-secondary); font-size: 0.875rem; margin-bottom: 0.75rem;">Fully responsive layout tested intentionally at 360px, 768px, and 1440px.</p>
+          <div class="badge" style="font-size: 0.75rem;">Strict Hand-Built Code</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 NorthPeak Digital Agency. All rights reserved.</p>
+        <p>Built with Vanilla HTML5 / CSS3 / ES6 JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/app.js" defer></script>
+  <script src="js/validation.js" defer></script>
+</body>
+</html>
